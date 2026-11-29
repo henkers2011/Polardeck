@@ -3,8 +3,15 @@ title: "Polardeck"
 github: "https://github.com/henkers2011/Polardeck"
 description: "This is a weather satellite ground station that operates off-grid and works with a RPi 3B+ with a custom built Power+GPS+RTC HAT. It has a custom built 3D printed RF-shielding clamshell case, retractable tripod V-dipole pod, and offline Leaflet.js GIS weather and ice map and weather prediction."
 created_at: "2026-11-25"
-total_time: "4.5h"
+total_time: "5.5h"
 ---
+
+## November 28, 2026: Started my BOM!
+I had to learn how to build charts in Github and decide on what components I will be using before \i can start designing the PCB. Here is  what I have so far!
+![](https://fabricate.hackclub-assets.com/43bdafd133bf7b0a191f1275555a18cb1e4d4ebbb8df6abb7fce47114475d673/image-png/Screenshot%202026-11-28%2022.35.47.png)
+
+I have the framework for it, so I just have to fill it up now!
+**Total time spent: 1h**
 
 ## November 27, 2026: Learned how radios work
 ___
