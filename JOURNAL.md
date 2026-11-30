@@ -6,6 +6,12 @@ created_at: "2026-11-25"
 total_time: "5.5h"
 ---
 
+## November 29, 2026: Continued on BOM
+---
+Found components that I will be using. I chose my filament, the brass heat set nuts and bolts, dipole antenna, and humidity barometric pressure and temperature sensor. Here is what it currently looks like:
+![](https://fabricate.hackclub-assets.com/20cdebd91591a0aadd32eb08d20ed923650ce6d1ca5982a84449b1f0df50b3ae/image-png/image.png)
+ **Total time spent: 1h**
+
 ## November 28, 2026: Started my BOM!
 I had to learn how to build charts in Github and decide on what components I will be using before \i can start designing the PCB. Here is  what I have so far!
 ![](https://fabricate.hackclub-assets.com/43bdafd133bf7b0a191f1275555a18cb1e4d4ebbb8df6abb7fce47114475d673/image-png/Screenshot%202026-11-28%2022.35.47.png)
